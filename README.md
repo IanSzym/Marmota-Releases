@@ -1,2 +1,22 @@
-# Marmota-Releases
-Descargas y actualizaciones de Marmota para Windows
+# Marmota · Simple Life
+
+Editor cooperativo de mapas para PC con Windows x64. Cada participante necesita Steam abierto, una cuenta propia, el juego base instalado y la misma versión del editor.
+
+**[Descargar la última versión](https://github.com/IanSzym/Marmota-Releases/releases/latest)**
+
+| Si es tu caso | Cómo empezar |
+| --- | --- |
+| Primera instalación | En la publicación descargá **Marmota-…-Windows.zip**. Extraelo completo en una carpeta con permiso de escritura y abrí **Iniciar Marmota.cmd**. |
+| Ya tenés la 0.9 | Cerrá el editor. Guardá [MarmotaLauncher.exe](https://github.com/IanSzym/Marmota-Releases/releases/latest/download/MarmotaLauncher.exe) junto a **Marmota.exe**. Abrí el lanzador y elegí **Actualizar**. |
+| Ya tenés la 0.10.0 o posterior | Abrí **Iniciar Marmota.cmd**. Si hay una actualización, podés instalarla o dejarla para después. |
+
+El lanzador verifica la firma del aviso de versión y comprueba la descarga. Conservá la carpeta **MarmotaCache** para reutilizar los mods. Las descargas son públicas y se pueden hacer sin una cuenta de GitHub. Los mapas y recursos se obtienen por separado desde Steam.
+
+### Primera sesión
+
+1. En **Anfitrión**, elegí el mapa y creá una sala. **Verde** sirve para practicar con un mapa pequeño.
+2. En **Unirme**, buscá al anfitrión. Podés entrar incluso después del inicio.
+3. En **Level → Objects**, seleccioná varias piezas con **Shift + clic** o arrastrando un recuadro.
+4. Usá **Ctrl+Z** para deshacer tu cambio y **Ctrl+Y** para rehacerlo. **F10** muestra el historial de la sala. El anfitrión puede retroceder y avanzar para todo el equipo.
+
+Distribución gratuita y no comercial para PC. El uso y la redistribución están sujetos al acuerdo de U3 SDK incluido en **LICENSE.txt**. Consultá **LEEME.txt** y **THIRDPARTYNOTICES.txt** dentro de la descarga.
