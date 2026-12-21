@@ -21,9 +21,13 @@ El lanzador verifica la firma del aviso de versión y comprueba la descarga. Con
 5. **Exterior** permite colocar objetos fuera del borde jugable, dentro de las regiones del nivel. **Alt + rueda** regula la altura del plano y **Alt + botón central** toma la altura de una superficie.
 6. Usá **Ctrl+Z** para deshacer tu cambio y **Ctrl+Y** para rehacerlo. **F10** muestra el historial de la sala. El anfitrión puede retroceder y avanzar para todo el equipo.
 
+### Corrección de Workshop · 0.17.1
+
+Con el editor cerrado, abrí **Iniciar Marmota.cmd → Actualizar** en ambas PC. La primera apertura comprueba los 19 paquetes, conserva los que ya están completos y prepara los faltantes mediante SteamCMD. Incluye Road Expansion, [Road Remastered Expansion de Nardo](https://steamcommunity.com/sharedfiles/filedetails/?id=2278042205) y Traffic Expansion (Fixed IDs). No hace falta borrar la caché ni suscribirse a mano.
+
 ### Calles, montaña y perfiles compartidos · 0.17
 
-Actualicen ambos a **0.17.0** con **Iniciar Marmota.cmd → Actualizar**. Hagan una copia del mapa antes de editar. El anfitrión tiene **Ver lista → Calles y tráfico** activado de fábrica. Pueden desactivarlo y se recuerda la elección. Steam prepara Road Expansion, Road Remastered Expansion y Traffic Expansion (Fixed IDs) en los equipos de la sesión. En **Environment → Roads** pulsá **B** o **Calles**.
+Hagan una copia del mapa antes de editar. El anfitrión tiene **Ver lista → Calles y tráfico** activado de fábrica. Pueden desactivarlo y se recuerda la elección. Steam prepara Road Expansion, Road Remastered Expansion y Traffic Expansion (Fixed IDs) en los equipos de la sesión. En **Environment → Roads** pulsá **B** o **Calles**.
 
 **Road Expansion** muestra 43 módulos con miniaturas. **Cruce equipado** arma cuatro brazos de calzada con las luces y los semáforos que elegiste. Alterná **Salidas abiertas** y **Con playas y remates** para agregar los dos estacionamientos y los dos finales. Una confirmación coloca todo el cruce como grupo de Objetos. Para deshacerlo, usá **Ctrl + Z**. Probá **RRE Line #1** sobre terreno plano. Arrastrá para repetir tramos de 28 m. Hacé clic para fijar la vista previa y confirmá con **Colocar**. Para continuar, acercá el cursor al extremo de una pieza compatible. El imán ajusta el giro, la altura y el acceso. **Alt** lo desactiva. **Shift** permite diagonales de 45°. Los módulos son objetos rígidos. Usá **Continuo** y **Montaña** para seguir pendientes largas.
 
