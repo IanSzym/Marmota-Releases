@@ -21,4 +21,11 @@ El lanzador verifica la firma del aviso de versión y comprueba la descarga. Con
 5. **Exterior** permite colocar objetos fuera del borde jugable, dentro de las regiones del nivel. **Alt + rueda** regula la altura del plano y **Alt + botón central** toma la altura de una superficie.
 6. Usá **Ctrl+Z** para deshacer tu cambio y **Ctrl+Y** para rehacerlo. **F10** muestra el historial de la sala. El anfitrión puede retroceder y avanzar para todo el equipo.
 
+### Herramientas de la 0.13
+
+* Apuntá a una pieza y pulsá **F** para copiar su modelo y estilo. **Shift + F** enfoca la selección. Con **Alt** al empezar a arrastrar una flecha de movimiento, duplicás la selección en un solo paso.
+* En el catálogo, **clic derecho** amplía el modelo. Arrastrá para girar y usá la rueda para hacer zoom. **Ctrl + rueda** cambia el tamaño de las fotos de la cuadrícula. **Favoritos**, **Recientes** y **Carpetas** son personales. **Equipo** comparte favoritos en la sala.
+* Sobre una foto, pulsá **1 a 9 o 0** para asignarla a tu barra. En el mapa usá la misma tecla para elegir la pieza. **Ctrl + número** asigna la pieza actual y **clic derecho** libera un casillero.
+* En **Environment → Roads**, hacé clic para trazar, **Shift + clic** para prolongar en línea recta y **X** para terminar. **Base automática** pinta bajo los tramos a nivel y retira el pasto reconocible. Para una calle existente, seleccioná un punto y usá **Pintar base**. **Quitar base** recupera el suelo original.
+
 Distribución gratuita y no comercial para PC. El uso y la redistribución están sujetos al acuerdo de U3 SDK incluido en **LICENSE.txt**. Consultá **LEEME.txt** y **THIRDPARTYNOTICES.txt** dentro de la descarga.
