@@ -21,9 +21,18 @@ El lanzador verifica la firma del aviso de versión y comprueba la descarga. Con
 5. **Exterior** permite colocar objetos fuera del borde jugable, dentro de las regiones del nivel. **Alt + rueda** regula la altura del plano y **Alt + botón central** toma la altura de una superficie.
 6. Usá **Ctrl+Z** para deshacer tu cambio y **Ctrl+Y** para rehacerlo. **F10** muestra el historial de la sala. El anfitrión puede retroceder y avanzar para todo el equipo.
 
-### Prefabs del equipo · 0.15
+### Calles en equipo · 0.16
 
-Actualicen todos a la **0.15.0** desde **Iniciar Marmota.cmd** antes de entrar.
+Actualicen todos a la **0.16.0** desde **Iniciar Marmota.cmd**. En **Environment → Roads** pueden trabajar en calles distintas a la vez. Cada uno conserva su selección. Si dos cambios coinciden en la misma calle, queda el primero que confirma el anfitrión y aparece un aviso. Para deshacer una edición de calles desde el historial, primero salgan todos de Roads.
+
+1. En **Veredas**, elegí la textura de **Calle** y la de **Vereda**. Podés empezar con **Barrio**, **Avenida** o **Sendero**. Los perfiles ajustan los lados, el ancho, la altura y las sendas. En una calle seleccionada, cambiar el asfalto tiene efecto inmediato.
+2. Activá **Izquierda**, **Derecha**, **Inicio** y **Final** en cualquier combinación. Para una franja de frente, dejá activo solo un extremo. Con **Nuevas · Automático** se repite el diseño al dibujar. En una calle existente pulsá **Aplicar a esta calle**. **Quitar veredas** conserva el asfalto.
+3. En **Trazar**, usá **Puntos** para definir tramos, **A mano** para arrastrar y soltar o **Curva** para marcar inicio, paso y final. Con **Paralela** seleccioná una calle abierta a nivel y hacé clic a un lado. **Ctrl + clic** sobre un eje inicia un ramal en modo Puntos, con el trazo anterior terminado. **Alt** suelta el imán. **X** termina o cancela el boceto.
+4. Al cruzar dos calles a nivel se recortan las veredas y se redondean las esquinas. **Sendas** marca los cruces peatonales donde hay dos veredas. Los frentes se ocultan en los extremos ocupados. En **Editar → Nivelar terreno** pasá el cursor para ver la zona, ajustá la banquina y hacé clic para nivelar cuando Terreno esté libre.
+
+Las esquinas se calculan entre calles distintas. Las veredas y sendas se guardan en Marmota y se generan al abrir la partida. La exportación de estas mallas a Unturned estándar sigue pendiente. Evitá autocruces y empalmes casi paralelos. Las entradas particulares y los rebajes de cordón requieren ajustes manuales. La nivelación conserva la pendiente a lo largo de la calle y omite tramos elevados.
+
+### Prefabs del equipo · 0.15
 
 1. En **Level → Objects**, arrastrá un recuadro alrededor de la construcción. Con **Shift + clic** podés sumar o quitar piezas.
 2. Pulsá **P** o **Prefabs**. Revisá la vista 3D de **Tu selección**, escribí un nombre y elegí **Guardar prefab**.
@@ -40,14 +49,13 @@ En **Environment → Roads**, **F1** cambia únicamente tu vista. **Puntos** dej
 
 * **Trazar** permite crear o extender calles. Elegí Suave, Recta o Manual y usá **X** para terminar.
 * **Editar** permite seleccionar desde el asfalto, la vereda o los puntos sin crear tramos por accidente. El punto activo se marca en amarillo. Usá Anterior, Siguiente o el botón central para ubicarlo. **Supr** elimina el punto y **Borrar calle** pide confirmación. Podés dividir y enderezar tramos, suavizar una curva o toda la calle y regular la altura con **Ctrl + rueda**. **Al suelo** devuelve el punto al terreno.
-* **Veredas** permite elegir izquierda, derecha o ambos lados según el sentido del trazado. Ajustá ancho y altura y pulsá **Crear veredas** o **Actualizar veredas**. La vereda sigue la calle completa y se guarda con ella. Los cruces, accesos vehiculares y rebajes especiales requieren ajustes manuales.
 
 ### Herramientas de la 0.14
 
 La sala requiere el mismo protocolo en todas las PC.
 
 * El anfitrión abre **Tab → Administración**, elige al invitado por nombre y SteamID, marca el rol y pulsa **Aplicar**. **Lectura** permite observar. **Editor** permite editar y deshacer cambios propios. **Admin** también puede retroceder y avanzar en el historial de todo el equipo. Solo el anfitrión concede permisos. La elección se recuerda por cuenta y mapa. Un invitado nuevo comienza en Lectura.
-* **Environment** se abre sin reservar toda la pestaña. Calles, Iluminación, Nodos y Navegación tienen turnos independientes. Una persona puede trazar una calle mientras otra trabaja el terreno o la luz. Cada herramienta de entorno sigue teniendo un solo autor a la vez.
+* **Environment** se abre sin reservar toda la pestaña. Calles, Iluminación, Nodos y Navegación tienen turnos independientes. Una persona puede trazar una calle mientras otra trabaja el terreno o la luz. Desde 0.16, Calles admite varios autores simultáneos.
 * En **Environment → Roads**, elegí **Suave**, **Recta** o **Manual**. Mové el cursor para ver el tramo y el ancho antes del clic. Elegí un ángulo o mantené **Shift** para ir en recta. **X** termina el trazo. Con el trazo suelto, tocá el asfalto para editar una calle o **Alt + clic** para empezar otra encima. **Suavizar nodo** ajusta las tangentes del punto elegido. Las guías solo se ven en tu selección.
 * En **Terrain → Heights**, probá **Detalle**, **Colina**, **Suavizar**, **Meseta** y **Rampa suave**. En Meseta el primer clic toma la altura. Para la rampa, arrastrá entre dos puntos. **Mi pincel** recupera tus ajustes.
 * Los árboles se sincronizan por separado con el permiso de Terreno. El destinatario conserva los árboles que siguen iguales. Los recursos sin modelo disponible requieren el mod correspondiente.
