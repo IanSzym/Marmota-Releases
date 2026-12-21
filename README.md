@@ -21,6 +21,19 @@ El lanzador verifica la firma del aviso de versión y comprueba la descarga. Con
 5. **Exterior** permite colocar objetos fuera del borde jugable, dentro de las regiones del nivel. **Alt + rueda** regula la altura del plano y **Alt + botón central** toma la altura de una superficie.
 6. Usá **Ctrl+Z** para deshacer tu cambio y **Ctrl+Y** para rehacerlo. **F10** muestra el historial de la sala. El anfitrión puede retroceder y avanzar para todo el equipo.
 
+### Editar calles y suavizar pendientes · 0.17.2
+
+Cerrá el editor y usá **Iniciar Marmota.cmd → Actualizar** en ambas PC. La versión 0.17.2 cambia el protocolo de red para guardar los anchos por calle. Antes de editar, respaldá la carpeta del proyecto de Marmota. El archivo nativo Paths.dat por sí solo conserva el ancho del material y necesita los datos de Marmota para recuperar el ancho personalizado.
+
+En **Environment → Roads** elegí una herramienta.
+
+- **Trazar** muestra una vista previa antes del primer punto. Con **Conexión automática** y el imán activos, arrancá sobre una calle para tomar su textura y su ancho. Si ajustaste el ancho manualmente, se respeta esa medida. **Alt** libera el imán. La barra inferior permite elegir una calzada y mostrar la **Grilla** métrica de referencia. **Medidas** configura la próxima calle. Un toque corto con el botón derecho retrocede un paso. Mantenelo pulsado para volar.
+- **Editar** permite seleccionar el asfalto o la vereda incluso con los puntos ocultos por **F1**. Probá materiales, mové los deslizadores o usá **+** y **−**. La calzada se mide de borde a borde, sin las veredas. **Del material** restaura el ancho de la textura. **Aplicar** comparte los cambios en toda esa calle. **Puntos** vuelve a las herramientas sin confirmar la vista previa. Los módulos rígidos de Workshop se editan como objetos.
+- **Editar → Terreno** compara el relieve actual en naranja y el propuesto en verde. El suavizado va de 0 a 100. Empezá en 50 y subilo a 85 para redondear las lomas. Ajustá la pendiente objetivo y la banquina. **Nivelar terreno** modifica el terreno por separado y respeta los puentes. Aplicá las medidas de la calle primero. Si la pendiente máxima supera el objetivo, alargá el trazado o revisá las alturas de los cruces.
+- **Demoler** resalta la calle en rojo. Hacé dos clics sobre la misma calle dentro de cuatro segundos para quitarla con sus veredas. Al apuntar a otra se cancela la confirmación. **X** sale del modo. **Ctrl + Z** deshace tu cambio.
+
+Los cruces en T siguen el material y las marcas de la vía pasante, incluso en curvas. En cruces de cuatro brazos se mantiene libre el centro.
+
 ### Corrección de Workshop · 0.17.1
 
 Con el editor cerrado, abrí **Iniciar Marmota.cmd → Actualizar** en ambas PC. La primera apertura comprueba los 19 paquetes, conserva los que ya están completos y prepara los faltantes mediante SteamCMD. Incluye Road Expansion, [Road Remastered Expansion de Nardo](https://steamcommunity.com/sharedfiles/filedetails/?id=2278042205) y Traffic Expansion (Fixed IDs). No hace falta borrar la caché ni suscribirse a mano.
