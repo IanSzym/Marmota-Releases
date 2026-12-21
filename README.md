@@ -21,9 +21,30 @@ El lanzador verifica la firma del aviso de versión y comprueba la descarga. Con
 5. **Exterior** permite colocar objetos fuera del borde jugable, dentro de las regiones del nivel. **Alt + rueda** regula la altura del plano y **Alt + botón central** toma la altura de una superficie.
 6. Usá **Ctrl+Z** para deshacer tu cambio y **Ctrl+Y** para rehacerlo. **F10** muestra el historial de la sala. El anfitrión puede retroceder y avanzar para todo el equipo.
 
+### Prefabs del equipo · 0.15
+
+Actualicen todos a la **0.15.0** desde **Iniciar Marmota.cmd** antes de entrar.
+
+1. En **Level → Objects**, arrastrá un recuadro alrededor de la construcción. Con **Shift + clic** podés sumar o quitar piezas.
+2. Pulsá **P** o **Prefabs**. Revisá la vista 3D de **Tu selección**, escribí un nombre y elegí **Guardar prefab**.
+3. Tu compañero abre **Prefabs**, busca el nombre, elige la construcción y pulsa **Colocar en el mapa**. El visor gira, se puede arrastrar y admite zoom con la rueda.
+4. Apuntá al terreno. **R** gira 15°, **Shift + R** gira 90° y la rueda ajusta la altura. **Clic** pega, **Shift + clic** repite y **Esc** o **X** cancela. Cada copia se deshace completa con **Ctrl + Z**.
+
+La biblioteca se guarda con la partida del anfitrión y se sincroniza al entrar. En Lectura podés consultar los prefabs. Editor y Admin pueden guardar y colocar. Solo Admin y el anfitrión pueden borrar un prefab tras confirmarlo. Las copias del mapa siguen siendo independientes.
+
+Cada prefab conserva las piezas seleccionables de Objects, sus posiciones relativas, rotaciones, escalas y ajustes de material. Terreno, árboles de terreno, calles, spawns y volúmenes se editan por separado. Las copias requieren escalas entre 0,25 y 4 por eje y los modelos disponibles. Si la vista 3D es parcial, el pegado sigue incluyendo todas las piezas.
+
+### Calles y veredas
+
+En **Environment → Roads**, **F1** cambia únicamente tu vista. **Puntos** deja las líneas en la calle que elegiste. **Todo** muestra todas las guías y **Oculto** las esconde. Al salir de Roads se ocultan los puntos.
+
+* **Trazar** permite crear o extender calles. Elegí Suave, Recta o Manual y usá **X** para terminar.
+* **Editar** permite seleccionar desde el asfalto, la vereda o los puntos sin crear tramos por accidente. El punto activo se marca en amarillo. Usá Anterior, Siguiente o el botón central para ubicarlo. **Supr** elimina el punto y **Borrar calle** pide confirmación. Podés dividir y enderezar tramos, suavizar una curva o toda la calle y regular la altura con **Ctrl + rueda**. **Al suelo** devuelve el punto al terreno.
+* **Veredas** permite elegir izquierda, derecha o ambos lados según el sentido del trazado. Ajustá ancho y altura y pulsá **Crear veredas** o **Actualizar veredas**. La vereda sigue la calle completa y se guarda con ella. Los cruces, accesos vehiculares y rebajes especiales requieren ajustes manuales.
+
 ### Herramientas de la 0.14
 
-Actualicen **ambos** desde el lanzador. La sala de la 0.14 requiere el mismo protocolo en todas las PC.
+La sala requiere el mismo protocolo en todas las PC.
 
 * El anfitrión abre **Tab → Administración**, elige al invitado por nombre y SteamID, marca el rol y pulsa **Aplicar**. **Lectura** permite observar. **Editor** permite editar y deshacer cambios propios. **Admin** también puede retroceder y avanzar en el historial de todo el equipo. Solo el anfitrión concede permisos. La elección se recuerda por cuenta y mapa. Un invitado nuevo comienza en Lectura.
 * **Environment** se abre sin reservar toda la pestaña. Calles, Iluminación, Nodos y Navegación tienen turnos independientes. Una persona puede trazar una calle mientras otra trabaja el terreno o la luz. Cada herramienta de entorno sigue teniendo un solo autor a la vez.
