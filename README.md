@@ -16,7 +16,9 @@ El lanzador verifica la firma del aviso de versión y comprueba la descarga. Con
 
 1. En **Anfitrión**, elegí el mapa y creá una sala. **Verde** sirve para practicar con un mapa pequeño.
 2. En **Unirme**, buscá al anfitrión. Podés entrar incluso después del inicio.
-3. En **Level → Objects**, seleccioná varias piezas con **Shift + clic** o arrastrando un recuadro.
-4. Usá **Ctrl+Z** para deshacer tu cambio y **Ctrl+Y** para rehacerlo. **F10** muestra el historial de la sala. El anfitrión puede retroceder y avanzar para todo el equipo.
+3. En **Level → Objects** abrí **Catálogo de objetos** para ver las fotos. Buscá por nombre, ID o GUID y elegí una categoría o mod. Pasá el mouse sobre un modelo para verlo girar. Un clic lo selecciona y vuelve al mapa. **Esc** vuelve sin cambiar de pieza. Con la silueta donde la quieras, hacé clic o pulsá **E** para colocarla.
+4. Seleccioná varias piezas con **Shift + clic** o arrastrando un recuadro. Podés mover, girar, escalar, copiar o borrar la selección en conjunto.
+5. **Exterior** permite colocar objetos fuera del borde jugable, dentro de las regiones del nivel. **Alt + rueda** regula la altura del plano y **Alt + botón central** toma la altura de una superficie.
+6. Usá **Ctrl+Z** para deshacer tu cambio y **Ctrl+Y** para rehacerlo. **F10** muestra el historial de la sala. El anfitrión puede retroceder y avanzar para todo el equipo.
 
 Distribución gratuita y no comercial para PC. El uso y la redistribución están sujetos al acuerdo de U3 SDK incluido en **LICENSE.txt**. Consultá **LEEME.txt** y **THIRDPARTYNOTICES.txt** dentro de la descarga.
