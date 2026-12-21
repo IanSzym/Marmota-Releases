@@ -21,6 +21,12 @@ El lanzador verifica la firma del aviso de versión y comprueba la descarga. Con
 5. **Exterior** permite colocar objetos fuera del borde jugable, dentro de las regiones del nivel. **Alt + rueda** regula la altura del plano y **Alt + botón central** toma la altura de una superficie.
 6. Usá **Ctrl+Z** para deshacer tu cambio y **Ctrl+Y** para rehacerlo. **F10** muestra el historial de la sala. El anfitrión puede retroceder y avanzar para todo el equipo.
 
+### Si la sala detecta un conflicto
+
+Actualicen los dos desde **Iniciar Marmota.cmd**. En la sala, pulsen **Botón solucionador de conflictos** para volver a comparar los recursos. Si la diferencia persiste, **Reparar … en esta PC** valida únicamente el paquete indicado con SteamCMD. Cada participante decide si repara su copia. Si cambiaron archivos, usen **Cerrar y abrir el lanzador** y vuelvan a entrar. Una versión de Marmota incompatible requiere actualizar el editor.
+
+Trolli baila mientras carga la sala. Tocá al personaje o elegí **Otro baile** para cambiar el paso. **Pausa** y **Seguir** solo controlan la animación.
+
 ### Herramientas de la 0.13
 
 * Apuntá a una pieza y pulsá **F** para copiar su modelo y estilo. **Shift + F** enfoca la selección. Con **Alt** al empezar a arrastrar una flecha de movimiento, duplicás la selección en un solo paso.
